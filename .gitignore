@@ -1,0 +1,4 @@
+scratch/
+*.sql.bak
+.DS_Store
+Thumbs.db
